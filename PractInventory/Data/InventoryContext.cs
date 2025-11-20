@@ -10,6 +10,7 @@ namespace PractInventory.Data
             
         }
         public DbSet<Product> Product { get; set; }  // This will create a table named 'Products'
+        public DbSet<MedicalProducts> Medicalproducts { get; set; } // this is for MedicalProduct table 
 
     }
 }
